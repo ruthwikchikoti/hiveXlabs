@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# hiveXlabs
 
-## Getting Started
+> Design. Build. Ship. Repeat.
 
-First, run the development server:
+The marketing website for **hiveXlabs** — a product studio that crafts modern web apps, AI-powered products, and design systems for companies that move fast and care about quality.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## What this site shows
+
+- **Hero** — animated headline, intro, and key metrics (50+ products shipped, 98% client satisfaction, 3x faster delivery, 24/7 support).
+- **Trusted by** — a marquee of partner companies (Scaler, InterviewBit, Epicure Robotics, Swifey, Pocket, OpenVision, PazCare, Dark Horse, Psychera).
+- **Features & Benefits** — three pinned, scroll-driven sections covering what hiveXlabs offers:
+  - Full-Stack Product Development — Next.js, TypeScript, component systems, CI/CD, MVP to scale.
+  - AI & Automation — RAG, prompts, evaluations, guardrails, and outcome-driven iteration.
+  - Design Systems & Performance — Core Web Vitals, accessibility, security, and observability from day one.
+- **Project Portfolio** — horizontally scrolling showcase of work across dating, personal finance, fintech, food delivery, IoT vending, mental health, and events/jobs.
+- **Contact** — a brief form that opens the user's mail client to `hello@hivexlabs.com`.
+- **Footer** — navigation, social links, and copyright.
+
+## Tech stack
+
+- [Next.js 15](https://nextjs.org) (App Router) + React 19
+- TypeScript
+- [Tailwind CSS v4](https://tailwindcss.com)
+- [GSAP](https://gsap.com) + ScrollTrigger for scroll-pinned animations
+- [Framer Motion](https://www.framer.com/motion/) for component motion
+- [OGL](https://github.com/oframe/ogl) for the WebGL "Threads" hero background
+- [Lenis](https://lenis.darkroom.engineering/) for smooth scrolling
+- [Lucide](https://lucide.dev) icons, [Outfit](https://fonts.google.com/specimen/Outfit) font
+
+## Project structure
+
+```
+app/
+  layout.tsx              # Root layout, metadata, fonts
+  page.tsx                # Home page composition
+  globals.css             # Tailwind + global styles
+  components/
+    Hero.tsx              # Animated hero with WebGL background
+    Threads.tsx           # OGL/WebGL animated threads
+    Legacy.tsx            # "Trusted by" logo marquee
+    logoLoop.tsx          # Reusable infinite logo loop
+    FeaturesAndBenefits.tsx  # Pinned scroll sections
+    ProjectShowcase.tsx   # Horizontal project carousel
+    ContactSection.tsx    # Contact form
+    Footer.tsx            # Site footer
+    GlassSurface.tsx      # Frosted-glass card primitive
+components/
+  GlassSurface.jsx        # Shared glass surface component
+public/                   # Static assets
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Getting started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Install dependencies and start the dev server:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm install
+npm run dev
+```
 
-## Learn More
+Open [http://localhost:3000](http://localhost:3000) to view the site.
 
-To learn more about Next.js, take a look at the following resources:
+### Available scripts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `npm run dev` — start the local development server
+- `npm run build` — create a production build
+- `npm run start` — run the production build
+- `npm run lint` — run ESLint
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Contact
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Email: hivexlabsx@gmail.com

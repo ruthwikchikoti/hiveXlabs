@@ -22,8 +22,9 @@ const outfitFont = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "CartAI",
-  description: "Your AI-powered cart solution",
+  title: "hiveXlabs",
+  description:
+    "hiveXlabs designs and builds modern web apps, AI-powered products, and design systems for companies that move fast and care about quality.",
 };
 
 export default function RootLayout({
